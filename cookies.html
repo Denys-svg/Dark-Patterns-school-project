@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcfa">
+  <meta name="description" content="Interaktivní ukázka dark patternů v cookie liště.">
+  <title>Cookie bludiště — Klikací minové pole</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Klikací minové pole — úvodní stránka">
+      <span class="brand-mark" aria-hidden="true">!</span>
+      <span>Klikací<br>minové pole</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="sr-only">Otevřít navigaci</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+      <a class="nav-link" href="index.html">Domů</a>
+      <a class="nav-link is-current" href="cookies.html" aria-current="page">Cookie bludiště</a>
+      <a class="nav-link" href="naliehavost.html">Poslední dvě minuty</a>
+      <a class="nav-cta" href="#ukazka">Přejít k ukázce <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="demo-hero page-wrap" aria-labelledby="demo-title">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Zpět na úvod</a>
+      <div class="demo-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Past 01 · Souhlas pod tlakem</p>
+        <h1 id="demo-title">Cookie<br><span class="headline-accent">bludiště</span></h1>
+        <p class="hero-lede">Někdy je jedno tlačítko obří a druhé se schovává za třemi nabídkami. Zkuste si vybrat, co chcete udělat.</p>
+      </div>
+      <div class="demo-stage" id="ukazka">
+        <div class="stage-content">
+          <section class="cookie-box" aria-labelledby="cookie-title">
+            <div class="cookie-box-top"><span class="cookie-icon" aria-hidden="true">🍪</span><span class="sim-badge">SIMULACE</span></div>
+            <p class="cookie-overline">Vaše volba je pro nás důležitá*</p>
+            <h3 id="cookie-title">Soubory cookies<br>pro lepší zážitek.</h3>
+            <p class="cookie-description">Používáme cookies, abychom si pamatovali, co máte rádi, co jste četli a možná i to, co jste četli předtím.</p>
+            <button class="button cookie-accept" type="button" data-choice="accept">Přijmout všechny sušenky <span aria-hidden="true">→</span></button>
+            <button class="cookie-manage" type="button" aria-expanded="false" aria-controls="cookie-settings">Nastavit předvolby <span aria-hidden="true">＋</span></button>
+            <div class="cookie-settings" id="cookie-settings" hidden>
+              <p class="settings-intro">Nastavení (2 z 3 jsou už zapnuté, jaká náhoda):</p>
+              <label class="setting-row"><span><strong>Nezbytné drobečky</strong><small>Bez nich web spadne do čaje.</small></span><input type="checkbox" checked disabled aria-label="Nezbytné cookies jsou vždy zapnuté"></label>
+              <label class="setting-row"><span><strong>Statistiky čtení</strong><small>Počítáme každé vaše kliknutí.</small></span><input type="checkbox" data-setting checked></label>
+              <label class="setting-row"><span><strong>Reklamy na míru</strong><small>Protože sušenek není nikdy dost.</small></span><input type="checkbox" data-setting checked></label>
+              <button class="button button-dark settings-save" type="button" data-choice="save">Uložit můj výběr</button>
+            </div>
+            <button class="cookie-reject" type="button" data-choice="reject">Ne, radši budu mít méně pohodlný internet</button>
+            <small class="cookie-footnote">* hlavně pro naše tlačítko „Přijmout vše“</small>
+          </section>
+        </div>
+        <div class="simulation-note"><span aria-hidden="true">ⓘ</span> Bez obav: tohle je jen maketa. Nic se neukládá ani neposílá.</div>
+      </div>
+    </section>
+
+    <section class="choice-result page-wrap" aria-live="polite" aria-atomic="true" data-result hidden>
+      <span class="result-icon" aria-hidden="true">✓</span>
+      <div><p class="eyebrow">Vaše volba</p><h2 data-result-title></h2><p data-result-text></p></div>
+      <button class="text-link result-reset" type="button" data-reset>Začít znovu <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <section class="debrief-band">
+      <div class="page-wrap debrief-grid">
+        <div><p class="eyebrow eyebrow-light">Rozbor pasti</p><h2>Tak co se tu vlastně dělo?</h2></div>
+        <div class="debrief-copy">
+          <p>Velké barevné tlačítko rovnou přijme všechno. Odmítnutí je schované dole, popsané tak, aby znělo jako špatná volba, a nastavení už má několik voleb zapnutých.</p>
+          <ul class="pattern-list">
+            <li><span>01</span><div><strong>Vizuální hierarchie</strong><small>Jedna možnost křičí, ostatní šeptají.</small></div></li>
+            <li><span>02</span><div><strong>Potvrzování zahanbením</strong><small>Text odmítnutí naznačuje, že si kazíte zážitek.</small></div></li>
+            <li><span>03</span><div><strong>Předem zaškrtnuté volby</strong><small>Výchozí nastavení může člověka postrčit k souhlasu.</small></div></li>
+          </ul>
+          <p class="debrief-tip"><span aria-hidden="true">↳</span> Dobrá lišta nabízí srozumitelné možnosti stejně snadno a bez nátlaku.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-wrap footer-inner">
+      <a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">!</span> Klikací minové pole</a>
+      <p>Interaktivní školní projekt o dark patterns</p>
+      <a href="#fake-terms" class="fake-terms" data-fake-terms>Falešné podmínky <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="fake-terms-note" id="fake-terms-note" hidden>Podmínka č. 1: smíte zavřít tuto stránku, kdykoliv budete chtít. <span aria-hidden="true">🙂</span></div>
+  </footer>
+</body>
+</html>

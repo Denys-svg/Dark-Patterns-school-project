@@ -15,5 +15,5 @@ Otevřete soubor index.html v prohlížeči. Projekt nepoužívá žádné dalš
 
 ## Odkazy
 
-- Školní web:
-- GitHub:
+- Školní web: [DOPLŇTE ODKAZ]
+- GitHub: [DOPLŇTE ODKAZ]

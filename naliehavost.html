@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcfa">
+  <meta name="description" content="Interaktivní ukázka falešné naléhavosti a odpočítávání v online nabídce.">
+  <title>Poslední dvě minuty — Klikací minové pole</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Klikací minové pole — úvodní stránka">
+      <span class="brand-mark" aria-hidden="true">!</span>
+      <span>Klikací<br>minové pole</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="sr-only">Otevřít navigaci</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+      <a class="nav-link" href="index.html">Domů</a>
+      <a class="nav-link" href="cookies.html">Cookie bludiště</a>
+      <a class="nav-link is-current" href="naliehavost.html" aria-current="page">Poslední dvě minuty</a>
+      <a class="nav-cta" href="#ukazka">Přejít k ukázce <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="demo-hero page-wrap" aria-labelledby="demo-title">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Zpět na úvod</a>
+      <div class="demo-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Past 02 · Falešná naléhavost</p>
+        <h1 id="demo-title">Poslední dvě<br><span class="headline-accent">minuty</span></h1>
+        <p class="hero-lede">Odpočet a zpráva o posledních kusech vás mají přimět jednat rychle. Zkuste se rozhodnout — nebo si v klidu přečtěte, co tahle nabídka skrývá.</p>
+      </div>
+      <div class="demo-stage urgency-stage" id="ukazka">
+        <div class="urgency-content">
+          <section class="urgency-card" aria-labelledby="offer-title">
+            <div class="urgency-badge">SIMULACE · ŽÁDNÝ SKUTEČNÝ PRODEJ</div>
+            <p class="urgency-overline">Speciální nabídka právě pro vás!</p>
+            <h2 id="offer-title">Cena, která zmizí za:</h2>
+            <div class="countdown" role="timer" aria-label="Ukázkový odpočet, časový tlak je pouze simulovaný" data-countdown>02:00</div>
+            <p class="urgency-expired" data-expired hidden>Odpočet skončil. Nabídka je stále dostupná.</p>
+            <div class="stock-warning"><span aria-hidden="true">!</span> Zbývají už jen <strong>2 kusy</strong> <small>(údaj je vymyšlený)</small></div>
+            <button class="button urgency-buy" type="button" data-urgency-choice="act">Vzít nabídku hned <span aria-hidden="true">→</span></button>
+            <button class="urgency-wait" type="button" data-urgency-choice="wait">Raději si to rozmyslím</button>
+            <p class="urgency-microcopy">Právě se dívá 17 lidí <span>·</span> Další výhodná nabídka se objeví za chvilku</p>
+          </section>
+          <p class="urgency-disclaimer">Všechny ceny, počty kusů i návštěvníci jsou vymyšlení. Nabídka nikam nevede a vaše volba se neukládá.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="urgency-result page-wrap" aria-live="polite" aria-atomic="true" data-urgency-result hidden>
+      <span class="result-icon" aria-hidden="true">✓</span>
+      <div><p class="eyebrow">Výsledek simulace</p><h2 data-urgency-title></h2><p data-urgency-text></p></div>
+      <button class="text-link urgency-reset" type="button" data-urgency-reset>Zkusit znovu <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <section class="debrief-band">
+      <div class="page-wrap debrief-grid">
+        <div><p class="eyebrow eyebrow-light">Rozbor pasti</p><h2>Opravdu nabídka končila?</h2></div>
+        <div class="debrief-copy">
+          <p>Odpočet, poslední dva kusy i počet právě přítomných návštěvníků vypadají jako důkaz, že musíte jednat hned. V této ukázce jsou všechna tato čísla smyšlená. Po skončení odpočtu se nabídka nikam neztratí.</p>
+          <ul class="pattern-list">
+            <li><span>01</span><div><strong>Falešný časový tlak</strong><small>Odpočet vytváří pocit, že na rozmyšlenou není čas.</small></div></li>
+            <li><span>02</span><div><strong>Umělý nedostatek</strong><small>Varování o posledních kusech může vyvolat strach, že o něco přijdete.</small></div></li>
+            <li><span>03</span><div><strong>Falešný dav</strong><small>Vymyšlený počet zájemců má nabídce dodat naléhavost i důvěryhodnost.</small></div></li>
+          </ul>
+          <p class="debrief-tip"><span aria-hidden="true">↳</span> Když vás web tlačí k rychlému rozhodnutí, zastavte se a ověřte si, zda je omezení skutečné.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-wrap footer-inner">
+      <a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">!</span> Klikací minové pole</a>
+      <p>Interaktivní školní projekt o dark patterns</p>
+      <a href="#fake-terms" class="fake-terms" data-fake-terms>Falešné podmínky <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="fake-terms-note" id="fake-terms-note" hidden>Podmínka č. 1: smíte zavřít tuto stránku, kdykoliv budete chtít. <span aria-hidden="true">🙂</span></div>
+  </footer>
+</body>
+</html>

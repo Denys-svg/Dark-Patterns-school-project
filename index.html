@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcfa">
+  <meta name="description" content="Klikací minové pole: satirický průvodce dark patterns a jejich triky.">
+  <title>Klikací minové pole — úvod</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Klikací minové pole — úvodní stránka">
+      <span class="brand-mark" aria-hidden="true">!</span>
+      <span>Klikací<br>minové pole</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="sr-only">Otevřít navigaci</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+      <a class="nav-link is-current" href="index.html" aria-current="page">Domů</a>
+      <a class="nav-link" href="cookies.html">Cookie bludiště</a>
+      <a class="nav-link" href="naliehavost.html">Poslední dvě minuty</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Malá výstava velkých triků</p>
+        <h1 id="hero-title">Klikni.<br><span class="headline-accent">Lituj.</span><br>Porozuměj.</h1>
+        <p class="hero-lede">Web, který vám ukáže, jak snadno se z obyčejného kliknutí stane malé dobrodružství s tlačítky, která mají vlastní názor.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="cookies.html">Vyzkoušet cookie past <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#co-jsou">Nejdřív vysvětlit <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note"><span aria-hidden="true">↳</span> Žádné skutečné cookies. Jen ukázka a trochu podezřelá tlačítka.</p>
+      </div>
+
+    </section>
+
+    <section class="intro-band" id="co-jsou">
+      <div class="page-wrap intro-grid">
+        <p class="eyebrow eyebrow-light">01 / Rychlé vysvětlení</p>
+        <div>
+          <h2>Dark patterns jsou designové triky, které vás postrčí k volbě výhodné hlavně pro někoho jiného.</h2>
+          <p>Schované odmítnutí, matoucí text nebo falešný časový tlak umí ztížit rozhodování. Firmy je používají, aby získaly souhlas, nákup nebo předplatné. Člověk pak často klikne rychleji, než si stihne všimnout, co vlastně potvrzuje.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stops page-wrap" aria-labelledby="stops-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / Zastávky na cestě</p><h2 id="stops-title">Dvě pasti.<br><span>Stejný cíl.</span></h2></div>
+        <p>Projděte si ukázky a pak si přečtěte, jaké triky se v nich schovávaly.</p>
+      </div>
+      <div class="stop-grid">
+        <article class="stop-card stop-card-live">
+          <div class="card-topline"><span class="card-number">01</span><span class="status-pill"><span></span> Interaktivní</span></div>
+          <p class="card-category">Souhlas &amp; cookies</p>
+          <h3>Cookie bludiště</h3>
+          <p>Přijmout vše je snadné. Odmítnout? No, to už je malá výprava.</p>
+          <a class="card-link" href="cookies.html">Vstoupit do bludiště <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="stop-card stop-card-live">
+          <div class="card-topline"><span class="card-number">02</span><span class="status-pill"><span></span> Interaktivní</span></div>
+          <p class="card-category">Falešná naléhavost</p>
+          <h3>Poslední dvě minuty</h3>
+          <p>Čas běží. Nabídka končí. A zítra tu bude úplně stejná.</p>
+          <a class="card-link" href="naliehavost.html">Vyzkoušet odpočet <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p class="disclaimer-note"><span aria-hidden="true">✳</span> Projekt je satira a vzdělávací ukázka. Nic nekupujete a vaše volby se nikam neposílají.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-wrap footer-inner">
+      <a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">!</span> Klikací minové pole</a>
+      <p>Interaktivní školní projekt o dark patterns</p>
+      <a href="#fake-terms" class="fake-terms" data-fake-terms>Falešné podmínky <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="fake-terms-note" id="fake-terms-note" hidden>Podmínka č. 1: smíte zavřít tuto stránku, kdykoliv budete chtít. <span aria-hidden="true">🙂</span></div>
+  </footer>
+</body>
+</html>
