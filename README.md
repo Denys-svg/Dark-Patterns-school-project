@@ -15,5 +15,5 @@ Otevřete soubor index.html v prohlížeči. Projekt nepoužívá žádné dalš
 
 ## Odkazy
 
-- Školní web: [DOPLŇTE ODKAZ]
-- GitHub: [DOPLŇTE ODKAZ]
+- Školní web: https://stratide25.llmp.spse-net.cz/aboutme/darkpatterns/index.html
+- GitHub: https://github.com/Denys-svg/Dark-Patterns-school-project
